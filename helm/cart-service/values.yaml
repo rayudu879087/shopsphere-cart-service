@@ -1,0 +1,11 @@
+image:
+  repository: 071138597726.dkr.ecr.us-east-1.amazonaws.com/shopsphere-cart-service
+  tag: "1.0.0"
+replicaCount: 2
+service:
+  port: 8003
+containerPort: 8003
+projectName: shopsphere
+environment: dev
+awsRegion: us-east-1
+secretStore: shopsphere

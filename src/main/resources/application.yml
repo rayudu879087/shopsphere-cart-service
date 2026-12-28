@@ -1,0 +1,15 @@
+server:
+  port: ${SERVER_PORT:8003}
+shopsphere:
+  redis:
+    enabled: ${REDIS_ENABLED:false}
+    host: ${REDIS_HOST:localhost}
+    port: ${REDIS_PORT:6379}
+    username: ${REDIS_USERNAME:}
+    replication-group-id: ${REDIS_REPLICATION_GROUP_ID:}
+    tls: ${REDIS_TLS:false}
+    region: ${AWS_REGION:us-east-1}
+
+logging:
+  pattern:
+    level: "trace_id=%mdc{trace_id} span_id=%mdc{span_id} %5p"
